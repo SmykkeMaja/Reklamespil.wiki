@@ -4,7 +4,7 @@ Herunder er et link til mit spil:
 
 * [spillet generelt](https://github.com/SmykkeMaja/Reklamespil/wiki/Spillet-generelt)
 
-* **Genre, målgruppe & budskab**
+* [Genre, målgruppe & budskab](https://github.com/SmykkeMaja/Reklamespil/wiki/Genre,-målgruppe-&-budskab)
 * **AIDA modellen**
 * **Elementer**
 * **2 Kodningstykker + rutediagram**
