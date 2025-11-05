@@ -2,7 +2,7 @@ Herunder er et link til mit spil:
 [spil](https://scratch.mit.edu/projects/1209916641)
 
 
-* **Spillet generelt**
+* [spillet generelt](https://github.com/SmykkeMaja/Reklamespil/wiki/Spillet-generelt)
 
 * **Genre, målgruppe & budskab**
 * **AIDA modellen**
