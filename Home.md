@@ -1,5 +1,4 @@
-Herunder er et link til mit spil: 
-[spil](https://scratch.mit.edu/projects/1209916641)
+Her kan du finde mit [spil](https://scratch.mit.edu/projects/1209916641)
 
 
 * [spillet generelt](https://github.com/SmykkeMaja/Reklamespil/wiki/Spillet-generelt)
